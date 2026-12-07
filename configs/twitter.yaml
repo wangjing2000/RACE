@@ -1,0 +1,5 @@
+data:
+  dataset: Twitter
+
+train:
+  num_workers: 0

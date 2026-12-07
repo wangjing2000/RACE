@@ -1,0 +1,5 @@
+data:
+  dataset: Weibo21
+
+train:
+  num_workers: 0
